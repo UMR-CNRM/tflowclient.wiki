@@ -92,6 +92,6 @@ Le script `~verolive/public/tflowclient/tflowclient_demo -a Cancel` permet de la
 
 Le code couleur utilisé n'est pas exactement celui de XCDP. En effet, pour rester compatible avec le maximum de terminaux, seule la palette standard de 16 couleurs est utilisée... cela limite un peu les possibilité !
 
-## Personnalisations supplémentaires
+# Personnalisations supplémentaires
 
 Les plus aventureux pourront modifier la palette de couleurs par défaut (via le fichier de configuration) et passer en mode 256 couleurs (si on a la chance d'avoir un terminal moderne). Pour cela, se référer au fichier `README.md` distribué avec le code.
